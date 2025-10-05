@@ -1,0 +1,132 @@
+
+:root {
+--cream: #f5f0e6;
+--brown: #4a3f35;
+--accent: #c9a66b;
+--dark: #2a2522;
+}
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: 'Montserrat', sans-serif;
+background: var(--cream);
+color: var(--dark);
+line-height: 1.6;
+}
+
+
+header {
+background: var(--brown);
+color: white;
+padding: 15px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+header h1 { font-size: 20px; }
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 15px;
+font-weight: 500;
+}
+nav a:hover { color: var(--accent); }
+
+
+.container {
+max-width: 1100px;
+margin: auto;
+padding: 20px;
+}
+.hero {
+text-align: center;
+padding: 50px 20px;
+}
+.hero h2 { font-size: 36px; color: var(--brown); }
+.hero p { margin: 15px 0; }
+.btn {
+display: inline-block;
+background: var(--accent);
+color: var(--dark);
+padding: 10px 20px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: 600;
+}
+.btn:hover { opacity: 0.9; }
+
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 15px;
+margin-top: 20px;
+}
+.gallery img {
+width: 100%;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.gallery :hover {
+ 
+  transform: scale(1.05);
+  cursor: zoom-in; /* ganti cursor jadi kaca pembesar */
+
+}
+
+form label { display:block; margin-top:10px; font-weight:500; }
+form input, form textarea {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+form button {
+margin-top: 15px;
+padding: 10px 15px;
+background: var(--brown);
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+form button:hover { background: var(--accent); color: var(--dark); }
+
+
+footer {
+background: var(--brown);
+color: white;
+text-align: center;
+padding: 15px;}
+.social a {
+color: white;
+text-decoration: none;
+margin-left: 15px;
+font-weight: 500;
+}
+.social a:hover { color: var(--accent);
+opacity: 100%;
+  animation: fadeIn 2s forwards;
+@keyframes identifier {
+  
+} }
+  
+
+.social {
+ font-family: 'Roboto'; 
+ list-style-type: none;
+}
+.logo img {
+  position: relative;
+  top: -5px;   /* geser ke bawah */
+  left: 5px;  /* geser ke kanan */
+  width: 30%;
+}
+body {
+  opacity: 3;       /* gambar agak transparan */
+}
+.socialabout {
+  text-align: center;
+}
